@@ -13,9 +13,11 @@ su root
 ## 首页软连接
 ## https://jingyan.baidu.com/article/9113f81b24aa9a2b3214c721.html
 # 4.安装phpmyadmin，初始化密码，调试mysql数据库（设置root登录，无密码登录等）
-https://www.osyunwei.com/archives/2014.html（Mysql忘记默认密码的重置方法）
-https://blog.csdn.net/sjshenjian/article/details/54576293（Mysql初始化root密码和允许远程访问）
-http://blog.sina.com.cn/s/blog_755f73940101rsrj.html（Phpmyadmin默认允许空密码设置）
+## 这个解决初始化数据库无法登陆的方法很有用：
+## https://blog.csdn.net/qq_35846773/article/details/80992155
+## https://www.osyunwei.com/archives/2014.html（Mysql忘记默认密码的重置方法）
+## https://blog.csdn.net/sjshenjian/article/details/54576293（Mysql初始化root密码和允许远程访问）
+## http://blog.sina.com.cn/s/blog_755f73940101rsrj.html（Phpmyadmin默认允许空密码设置）
 先设置mysql管理员账户的密码，如有必要再进行允许空密码登录的操作，在配置lamp环境的界面会提示你设置mysql登录密码，要自己观察不要错过
 # 5.安装mysql开发依赖库
 sudo apt-get install libmysqlclient-dev（必须安装）
