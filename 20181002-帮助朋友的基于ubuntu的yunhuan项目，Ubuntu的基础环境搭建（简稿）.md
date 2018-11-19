@@ -5,11 +5,13 @@ http://releases.ubuntu.com/?_ga=2.166166075.403283111.1539048505-1439669009.1526
 sudo passwd root
 su root
 # 3.安装lamp环境
-sudo apt-get update
-apt-get install tasksel
-sudo tasksel
-sudo apt-get install vsftpd(ftp可选)
-sudo apt-get install openssh-server（sftp可选）
+## sudo apt-get update
+## apt-get install tasksel
+## sudo tasksel
+## sudo apt-get install vsftpd(ftp可选)
+## sudo apt-get install openssh-server（sftp可选）
+## 首页软连接
+## https://jingyan.baidu.com/article/9113f81b24aa9a2b3214c721.html
 # 4.安装phpmyadmin，初始化密码，调试mysql数据库（设置root登录，无密码登录等）
 https://www.osyunwei.com/archives/2014.html（Mysql忘记默认密码的重置方法）
 https://blog.csdn.net/sjshenjian/article/details/54576293（Mysql初始化root密码和允许远程访问）
