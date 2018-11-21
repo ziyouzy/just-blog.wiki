@@ -33,5 +33,6 @@ https://download.qt.io/archive/qt/（版本库）
 # 9.赋予执行文件777权限
 chmod -R 777 ***
 # 11.将系统无线网络禁用，软件即可顺利运行
-# .
-# .
+# 12
+# qt的组件拆卸与安装：
+## https://stackoverflow.com/questions/22775906/how-to-update-component-in-qt-5-2-1
