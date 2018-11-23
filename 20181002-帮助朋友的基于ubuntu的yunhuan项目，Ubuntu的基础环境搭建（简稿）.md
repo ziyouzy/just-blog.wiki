@@ -11,6 +11,8 @@ su root
 ## sudo apt-get install vsftpd(ftp可选)
 ## sudo apt-get install openssh-server（sftp可选）
 ## 首页软连接
+## 安装FileZilla
+## https://blog.csdn.net/stubbornness1219/article/details/50909760
 ## https://jingyan.baidu.com/article/9113f81b24aa9a2b3214c721.html
 # 4.安装phpmyadmin，初始化密码，调试mysql数据库（设置root登录，无密码登录等）
 ## 这个解决初始化数据库无法登陆的方法很有用：
