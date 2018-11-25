@@ -7,3 +7,4 @@
 
 qwidget的继承与重载
 https://blog.csdn.net/l1216766050/article/details/80209110
+重载一般都是重新设计protected成员
