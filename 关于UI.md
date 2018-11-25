@@ -8,3 +8,40 @@
 qwidget的继承与重载
 https://blog.csdn.net/l1216766050/article/details/80209110
 重载一般都是重新设计protected成员
+//customGroup.h
+#ifndef CUSTOMGROUPBOX_H
+#define CUSTOMGROUPBOX_H
+ 
+#include <QGroupBox>
+ 
+class customGroupBox : public QGroupBox
+{
+    Q_OBJECT
+ 
+public:
+    customGroupBox(QWidget *parent);
+    ~customGroupBox();
+ 
+protected:
+    virtual void paintEvent(QPaintEvent* event);    // 这是重载QWidget的方法
+};
+ 
+#endif // CUSTOMGROUPBOX_H
+
+
+#include "customGroupBox.h"
+ 
+customGroupBox::customGroupBox(QWidget *parent) : QGroupBox(parent)
+{
+ 
+}
+ 
+customGroupBox::~customGroupBox()
+{
+ 
+}
+ 
+void customGroupBox::paintEvent(QPaintEvent* event)
+{
+    /*这里写上你需要绘制的方法即可, 注意这里的坐标系统是局部的*/
+}
