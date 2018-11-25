@@ -4,3 +4,6 @@
 ## https://bbs.csdn.net/wap/topics/380185939
 ## mysql多表联合查询
 ## https://blog.csdn.net/qi_fei/article/details/55270742
+
+qwidget的继承与重载
+https://blog.csdn.net/l1216766050/article/details/80209110
