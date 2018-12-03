@@ -38,3 +38,4 @@ chmod -R 777 ***
 # 12
 # qt的组件拆卸与安装：
 ## https://stackoverflow.com/questions/22775906/how-to-update-component-in-qt-5-2-1
+水浸
