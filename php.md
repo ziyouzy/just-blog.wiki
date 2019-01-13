@@ -9,3 +9,6 @@
 
 ## 数组的使用
 ### https://www.cnblogs.com/xudong-bupt/p/3855132.html
+
+## 数组删除元素
+### http://www.php.cn/php-weizijiaocheng-391254.html
