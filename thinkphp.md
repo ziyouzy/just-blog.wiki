@@ -3,3 +3,6 @@
 
 # 一个常用的通过cURL发送HTTP请求的函数
 ### http://www.thinkphp.cn/topic/23686.html
+
+# 对于前置操作的格式要求
+### https://www.jianshu.com/p/744108f785cf
