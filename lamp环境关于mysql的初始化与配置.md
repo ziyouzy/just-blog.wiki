@@ -19,5 +19,7 @@ CREATE USER 'username'@'host' IDENTIFIED BY 'password';
 
 格式：grant 权限 on 数据库名.表名 to 用户@登录主机 identified by "用户密码"；*.*代表所有权；
 
+## GRANT ALL PRIVILEGES ON *.* TO 'mysql'@'localhost’ WITH GRANT OPTION   赋予mysql最高权限；
+
 @ 后面是访问MySQL的客户端IP地址（或是 主机名） % 代表任意的客户端，如果填写 localhost 为本地访问（那此用户就不能远程访问该mysql数据库了）。
 
