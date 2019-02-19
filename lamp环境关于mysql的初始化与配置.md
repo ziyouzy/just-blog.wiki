@@ -1,0 +1,23 @@
+### 1.使用通用方法安装lamp环境，一定要注意配置root密码的环节步骤，记住配置的密码
+### 2.lamp环境安装完成后，以root权限登录mysql"mysql -u root -p",登录成功证明mysql初始化完成
+### 3.创建全域账户：
+命令:
+
+CREATE USER 'username'@'host' IDENTIFIED BY 'password';
+
+说明：
+
+    username：你将创建的用户名
+    host：指定该用户在哪个主机上可以登陆，如果是本地用户可用localhost，如果想让该用户可以从任意远程主机登陆，可以使用通配符%
+    password：该用户的登陆密码，密码可以为空，如果为空则该用户可以不需要密码登陆服务器
+
+### 4.给账户赋予适当的权限：
+
+授权：GRANT ALL PRIVILEGES ON  *.* TO ‘username’@‘%’ IDENTIFIED BY 'password’；
+
+刷新权限：FLUSH PRIVILEGES;
+
+格式：grant 权限 on 数据库名.表名 to 用户@登录主机 identified by "用户密码"；*.*代表所有权；
+
+@ 后面是访问MySQL的客户端IP地址（或是 主机名） % 代表任意的客户端，如果填写 localhost 为本地访问（那此用户就不能远程访问该mysql数据库了）。
+
