@@ -23,3 +23,5 @@ CREATE USER 'username'@'host' IDENTIFIED BY 'password';
 
 @ 后面是访问MySQL的客户端IP地址（或是 主机名） % 代表任意的客户端，如果填写 localhost 为本地访问（那此用户就不能远程访问该mysql数据库了）。
 
+### 创建完成后讲网络设置成固定ip，用其他同域widnow电脑通过navicat（原来是使用phpmyadmin）远程登录数据库，创建节点注册表
+
