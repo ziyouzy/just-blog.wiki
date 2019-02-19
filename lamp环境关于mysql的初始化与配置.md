@@ -15,6 +15,13 @@ CREATE USER 'username'@'host' IDENTIFIED BY 'password';
 
 授权：GRANT ALL PRIVILEGES ON  *.* TO ‘username’@‘%’ IDENTIFIED BY 'password’；
 
+
+查看一下你的php.ini文件（在你的php安装目录下），如果你是在linux系统，查找;
+;extension=php_mbstring.dll
+如果在linux系统下，去除前面的分号，改为extension=php_mbstring.so。
+如果在widows系统下，直接去除前面的分号即可。
+注意查找一下，你的php目录下的ext子目录下有无php_mbstring.dll文件
+
 刷新权限：FLUSH PRIVILEGES;
 
 格式：grant 权限 on 数据库名.表名 to 用户@登录主机 identified by "用户密码"；*.*代表所有权；
