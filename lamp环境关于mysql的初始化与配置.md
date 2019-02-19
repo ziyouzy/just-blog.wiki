@@ -25,3 +25,6 @@ CREATE USER 'username'@'host' IDENTIFIED BY 'password';
 
 ### 创建完成后讲网络设置成固定ip，用其他同域widnow电脑通过navicat（原来是使用phpmyadmin）远程登录数据库，创建节点注册表
 
+### MySQL无法远程连接解决方案
+### https://www.cnblogs.com/gotodsp/p/5673933.html
+
