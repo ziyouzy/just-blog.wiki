@@ -35,3 +35,8 @@ CREATE USER 'username'@'host' IDENTIFIED BY 'password';
 ### MySQL无法远程连接解决方案
 ### https://www.cnblogs.com/gotodsp/p/5673933.html
 
+
+再然后，建立软连接
+https://jingyan.baidu.com/article/9113f81b24aa9a2b3214c721.html
+在然后会遇到mbstring问题，优先用重启方式解决
+
