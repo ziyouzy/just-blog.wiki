@@ -52,4 +52,5 @@ cd /home/be/PMS_C/env
 ### 另一种方式：
 ## https://blog.csdn.net/zilanpotou182/article/details/71173361
 
-gnome-session-properties
+# **gnome-session-properties**
+***
