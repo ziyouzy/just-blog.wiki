@@ -29,7 +29,9 @@ apt-get install phpmyadmin
 首页软连接:
 必须建立一个软连接，进入/var/www/html，输入:
 sudo ln -s /usr/share/phpmyadmin phpmyadmin
-重启apache，初始化密码，调试mysql数据库（设置root登录，无密码登录等）
+重启apache：service httpd restart 
+
+初始化密码，调试mysql数据库（设置root登录，无密码登录等）
 
 创建yunhuan_UI、yunhuan_backgound高权限本地帐号
 创建door表，Void_node表：
