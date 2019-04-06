@@ -29,7 +29,24 @@ apt-get install phpmyadmin
 首页软连接:
 必须建立一个软连接，进入/var/www/html，输入:
 sudo ln -s /usr/share/phpmyadmin phpmyadmin
-重启apache：service httpd restart 
+重启apache：
+一、Start Apache 2 Server /启动apache服务
+
+/etc/init.d/apache2 start
+
+or
+$ sudo /etc/init.d/apache2 start
+
+二、 Restart Apache 2 Server /重启apache服务
+
+/etc/init.d/apache2 restart
+
+or
+$ sudo /etc/init.d/apache2 restart
+
+三、Stop Apache 2 Server /停止apache服务
+
+/etc/init.d/apache2 stop
 
 初始化密码，调试mysql数据库（设置root登录，无密码登录等）
 
