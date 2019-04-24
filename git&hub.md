@@ -13,3 +13,6 @@
 
 ====
 ## https://www.cnblogs.com/lxm20145215----/p/5905765.html
+
+### 关于remote等其他细节
+### https://blog.csdn.net/lamp_yang_3533/article/details/80379246
