@@ -7,4 +7,6 @@
 ### https://blog.csdn.net/sean_8180/article/details/81634425
 ### https://blog.csdn.net/qq_40194498/article/details/80783700
 
+### HTTP Basic Authentication基本认证
+### https://blog.csdn.net/zhoushuangjian511/article/details/51146860
 ### https://stackoverflow.com/questions/1512849/basic-authentication-with-qt-qnetworkaccessmanager
