@@ -4,7 +4,10 @@
 ### 环境变量101
 ### https://blog.csdn.net/kwame211/article/details/79011360
 
-###环境变量102
+### 环境变量102
 ### https://blog.csdn.net/kwame211/article/details/79011360
 ### beegoapi
 ### https://blog.csdn.net/qq_21794823/article/details/78194206
+### 环境变量103
+### https://blog.csdn.net/qq_31877249/article/details/80607186
+### 其实是要先修改environment，在修改PATH,两个都要改
