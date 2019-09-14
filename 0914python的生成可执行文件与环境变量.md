@@ -1,0 +1,1 @@
+通过pip安装的pyinstaller模块十分好用，但是安装完之后是需要在命令行下运行，所以需要配置好环境变量，其bin存在于python3的安装目录bin文件夹下，当前位置是：downloadDir/python3/bin
