@@ -27,6 +27,6 @@ http://www.it1352.com/647196.html
         /usr/local/lib/libopencv_video.so \
         /usr/local/lib/libopencv_videostab.so
 
-### INCLUDEPATH += $$PWD/../../usr/include/mysql \
+### INCLUDEPATH +=
                $$PWD/../../usr/local/include/opencv \
                $$PWD/../../usr/local/include/opencv2
