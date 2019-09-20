@@ -183,4 +183,5 @@ mainwindow_warningservice.cpp里void MainWindow::slot_formSelfTimerWARN(QString 
     }
 将空调的210308改成ek3030e专属的210304
 
-# 9：20 14：44至此所有的都改完了
+# 9月20 14：44至此所有的都改完了
+# 9月20 14：53发现错误，是关于setting.ini的，setting_detail中操作的是像About_ZNDB这样的笼统名称，而datawidget中读取的是带具体名称的节点，先将datawidget中的具体名称改成笼统名称
