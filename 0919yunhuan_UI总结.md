@@ -161,3 +161,5 @@ QSettings st("/yunhuan/setting.conf",QSettings::IniFormat);
 ### 临时情况，当前ups，智能电表，空调是锁定状态，需要解锁，因为之前设计冷通道被锁定了
 ### 临时情况，datawidget和yibiaowidget的报警对应关系错位，也是因为冷通道的原因
 ### 在修改第一个临时情况时，发现了datawidget中的MyLTDDataWidget->slot_resetonline(QString)中存在两个if(id.compare("ups") ==0)造成了ups的相关设置失效，删除一个后一切正常。好消息是，设置也的锁定是通过修改setting.ini实现的，所以修改起来容易很多很多
+
+### 9月20日 14:25，开始修改第二个临时情况
