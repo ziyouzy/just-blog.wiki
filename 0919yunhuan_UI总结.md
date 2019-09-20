@@ -153,3 +153,9 @@ QSettings st("/yunhuan/setting.conf",QSettings::IniFormat);
     }
     painter.setFont(fontheitismall);
     painter.drawText(1024+1024-50-90,200,"后门湿度");
+
+###         painter.setPen(Qt::white);
+        foreImg.load("/root/basic_cricle_green_simple.png");
+        foreImg =foreImg.scaled(basic_size/*,Qt::IgnoreAspectRatio,Qt::SmoothTransformation*/);
+        painter.drawPixmap(1024+1024-40-120,40,foreImg)
+复制这个即可，里面包涵文字是白还是红，下面的drawtext写好if（！onlinewsd）即可
