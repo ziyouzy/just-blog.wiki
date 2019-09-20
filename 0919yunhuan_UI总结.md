@@ -9,8 +9,6 @@
 connect(myLtdsettingPage,SIGNAL(sig_toltdwidgetforresetallonline(QString)),MyLTDDataWidget,SLOT(slot_resetonline(QString)));
 connect(myLtdsettingPage,SIGNAL(sig_toltdwidgetforresetallonline(QString)),this,SLOT(slot_ResetMSGfactory(QString)));
 
-
-
 setting_page.cpp 175-180:
 connect(mySetting_Detail,SIGNAL(sig_toltdwidgetforresetallonline(QString)),this,SIGNAL(sig_toltdwidgetforresetallonline(QString)));
 setting_detail.cpp 1165-1170:
@@ -159,3 +157,5 @@ QSettings st("/yunhuan/setting.conf",QSettings::IniFormat);
         foreImg =foreImg.scaled(basic_size/*,Qt::IgnoreAspectRatio,Qt::SmoothTransformation*/);
         painter.drawPixmap(1024+1024-40-120,40,foreImg)
 复制这个即可，里面包涵文字是白还是红，下面的drawtext写好if（！onlinewsd）即可
+
+### 临时情况，当前ups，智能电表，空调是锁定状态，需要解锁，因为之前设计冷通道被锁定了
