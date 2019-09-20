@@ -168,3 +168,19 @@ QSettings st("/yunhuan/setting.conf",QSettings::IniFormat);
 沿着slot_formSelfTimerWARN往上寻找，存在着一个分支，一个是通过：
 mainwindow_warningservice.cpp里void MainWindow::slot_formSelfTimerWARN(QString str)对数据库的0->1的预警操作，
 另一个是LTDYibiaoWidget.cpp里void LtdYibiaoWidget::slot_formSelfTimerWARN(QString str)对yibiaowidget的红绿显示操作
+### 9月20日 14:35,yibiaowidget修改完成，其实没有什么错误
+# 向上寻找到runablewarndbvonde_init，这里发现需要修改的内容是：
+    if(nodename.compare("kt") ==0){
+        nodename ="494f3031210304";
+    }else if(nodename.compare("wsd") ==0){
+        nodename ="494f3031010304";
+    }else if(nodename.compare("zndb") ==0){
+        nodename ="494f3031310308";
+    }else if(nodename.compare("ups") ==0){
+        nodename ="494f3031110418";
+    }else if(nodename.compare("io") ==0){
+        nodename ="494f3031f10201";
+    }
+将空调的210308改成ek3030e专属的210304
+
+# 9：20 14：44至此所有的都改完了
