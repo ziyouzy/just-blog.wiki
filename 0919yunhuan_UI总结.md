@@ -9,6 +9,8 @@
 connect(myLtdsettingPage,SIGNAL(sig_toltdwidgetforresetallonline(QString)),MyLTDDataWidget,SLOT(slot_resetonline(QString)));
 connect(myLtdsettingPage,SIGNAL(sig_toltdwidgetforresetallonline(QString)),this,SLOT(slot_ResetMSGfactory(QString)));
 
+# **暂不修改timerSlot_selfUpdater()里的内容**
+
 
 setting_page.cpp 175-180:
 connect(mySetting_Detail,SIGNAL(sig_toltdwidgetforresetallonline(QString)),this,SIGNAL(sig_toltdwidgetforresetallonline(QString)));
