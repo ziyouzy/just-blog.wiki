@@ -9,7 +9,6 @@
 connect(myLtdsettingPage,SIGNAL(sig_toltdwidgetforresetallonline(QString)),MyLTDDataWidget,SLOT(slot_resetonline(QString)));
 connect(myLtdsettingPage,SIGNAL(sig_toltdwidgetforresetallonline(QString)),this,SLOT(slot_ResetMSGfactory(QString)));
 
-# **暂不修改timerSlot_selfUpdater()里的内容**
 
 
 setting_page.cpp 175-180:
@@ -41,3 +40,4 @@ setting.cpp已经移植过了
 未定义，添加即可
 
 ### 6.接下来就是datawidget的各个显示节点了，先修改吧，看看效果吧，除了painevent其他的什么先都不用改
+# **暂不修改timerSlot_selfUpdater()里的内容**
