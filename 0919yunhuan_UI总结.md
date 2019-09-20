@@ -125,3 +125,31 @@ QSettings st("/yunhuan/setting.conf",QSettings::IniFormat);
         if(s.compare("close")==0||s.compare("closelock")==0)
             onlinejksz =false;
     }
+### 6.2.试着修改了一个，其实还算容易，因为设备未挂在和设备正常是一样的，复制一下即可，具体如下：
+### if(!onlinewsd){
+        painter.setPen(Qt::white);
+        foreImg.load("/root/basic_cricle_green_simple.png");
+        foreImg =foreImg.scaled(basic_size/*,Qt::IgnoreAspectRatio,Qt::SmoothTransformation*/);
+        painter.drawPixmap(1024+1024-40-120,40,foreImg);
+    }else if(maxwsdsd<coreFlSd[2]||minwsdsd>=coreFlSd[2]){
+        painter.setPen(Qt::red);
+        foreImg.load("/root/basic_cricle_red_simple.png");
+        foreImg =foreImg.scaled(basic_size/*,Qt::IgnoreAspectRatio,Qt::SmoothTransformation*/);
+        painter.drawPixmap(1024+1024-40-120,40,foreImg);
+    }else{
+        painter.setPen(Qt::white);
+        foreImg.load("/root/basic_cricle_green_simple.png");
+        foreImg =foreImg.scaled(basic_size/*,Qt::IgnoreAspectRatio,Qt::SmoothTransformation*/);
+        painter.drawPixmap(1024+1024-40-120,40,foreImg);
+***
+
+    }
+    painter.setFont(fontheiti);
+
+    if(!onlinewsd){
+        painter.drawText(1024+85+270+270+270,110,"--");
+    }else if(coreStrSd[2].compare("9999") !=0){
+        painter.drawText(1024+85+270+270+270,110,coreStrSd[2]+"%");
+    }
+    painter.setFont(fontheitismall);
+    painter.drawText(1024+1024-50-90,200,"后门湿度");
