@@ -163,3 +163,8 @@ QSettings st("/yunhuan/setting.conf",QSettings::IniFormat);
 ### 在修改第一个临时情况时，发现了datawidget中的MyLTDDataWidget->slot_resetonline(QString)中存在两个if(id.compare("ups") ==0)造成了ups的相关设置失效，删除一个后一切正常。好消息是，设置也的锁定是通过修改setting.ini实现的，所以修改起来容易很多很多
 
 ### 9月20日 14:25，开始修改第二个临时情况
+# 这个其实挺重要的，因为一会还是很有纪律遇到冷通道与智能机柜的切换问题：
+# 1.沿着datawidget中的sig_selftimerWARN向上寻找，在mainwindow中找到：connect(MyLTDDataWidget,SIGNAL(sig_selftimerWARN(QString)),MyLTDYibiaoWidget,SLOT(slot_formSelfTimerWARN(QString)));
+沿着slot_formSelfTimerWARN往上寻找，存在着一个分支，一个是通过：
+mainwindow_warningservice.cpp里void MainWindow::slot_formSelfTimerWARN(QString str)对数据库的0->1的预警操作，
+另一个是LTDYibiaoWidget.cpp里void LtdYibiaoWidget::slot_formSelfTimerWARN(QString str)对yibiaowidget的红绿显示操作
