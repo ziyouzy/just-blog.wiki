@@ -41,3 +41,87 @@ setting.cpp已经移植过了
 
 ### 6.接下来就是datawidget的各个显示节点了，先修改吧，看看效果吧，除了painevent其他的什么先都不用改
 # **暂不修改timerSlot_selfUpdater()里的内容**
+### 6.1.datawidget的初始化函数中存在这个模块，将其添加进去：
+QSettings st("/yunhuan/setting.conf",QSettings::IniFormat);
+    QString s;
+
+    if(st.contains(tr("AboutWSD/myQtonlineWSD"))){
+        s =st.value("AboutWSD/myQtonlineWSD").toString();
+        if(s.compare("open")==0||s.compare("openlock")==0)
+            onlinewsd =true;
+
+        if(s.compare("close")==0||s.compare("closelock")==0)
+            onlinewsd =false;
+    }
+
+    if(st.contains(tr("AboutSJ/myQtonlineSJ"))){
+        s =st.value("AboutSJ/myQtonlineSJ").toString();
+        if(s.compare("open")==0||s.compare("openlock")==0)
+            onlinesj =true;
+
+        if(s.compare("close")==0||s.compare("closelock")==0)
+            onlinesj =false;
+    }
+
+    if(st.contains(tr("AboutYG/myQtonlineYG"))){
+        s =st.value("AboutYG/myQtonlineYG").toString();
+        if(s.compare("open")==0||s.compare("openlock")==0)
+            onlineyg =true;
+
+        if(s.compare("close")==0||s.compare("closelock")==0)
+            onlineyg =false;
+    }
+
+    if(st.contains(tr("AboutTC/myQtonlineTC"))){
+        s =st.value("AboutTC/myQtonlineTC").toString();
+        if(s.compare("open")==0||s.compare("openlock")==0)
+            onlinetc =true;
+
+        if(s.compare("close")==0||s.compare("closelock")==0)
+            onlinetc =false;
+    }
+
+    if(st.contains(tr("AboutZNDB/myQtonlineZNDB"))){
+        s =st.value("AboutZNDB/myQtonlineZNDB").toString();
+        if(s.compare("open")==0||s.compare("openlock")==0)
+            onlinezndb =true;
+
+        if(s.compare("close")==0||s.compare("closelock")==0)
+            onlinezndb =false;
+    }
+
+    if(st.contains(tr("AboutUPS/myQtonlineUPS"))){
+        s =st.value("AboutUPS/myQtonlineUPS").toString();
+        if(s.compare("open")==0||s.compare("openlock")==0)
+            onlineups =true;
+
+        if(s.compare("close")==0||s.compare("closelock")==0)
+            onlineups =false;
+    }
+
+    if(st.contains(tr("AboutKT/myQtonlineKT"))){
+        s =st.value("AboutKT/myQtonlineKT").toString();
+        if(s.compare("open")==0||s.compare("openlock")==0)
+            onlinekt =true;
+
+        if(s.compare("close")==0||s.compare("closelock")==0)
+            onlinekt =false;
+    }
+
+    if(st.contains(tr("AboutBJSZ/myQtonlineBJSZ"))){
+        s =st.value("AboutBJSZ/myQtonlineBJSZ").toString();
+        if(s.compare("open")==0||s.compare("openlock")==0)
+            onlinebjsz =true;
+
+        if(s.compare("close")==0||s.compare("closelock")==0)
+            onlinebjsz =false;
+    }
+
+    if(st.contains(tr("AboutJKSZ/myQtonlineJKSZ"))){
+        s =st.value("AboutJKSZ/myQtonlineJKSZ").toString();
+        if(s.compare("open")==0||s.compare("openlock")==0)
+            onlinejksz =true;
+
+        if(s.compare("close")==0||s.compare("closelock")==0)
+            onlinejksz =false;
+    }
