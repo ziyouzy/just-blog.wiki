@@ -5,3 +5,34 @@
 ### 3.1从中可以发现，kt会分为两个（kt1,kt2），是因为有些显示的值为float，有些为字符串，这次只保留了回风温度，要注意，只保留了回风温度，但是需要把删除的那两个变量注释掉，有助于下一步修改，运行后，才会提示datawidget中的painEvent的错误
 ### 4.然后是datawidget中的painEvent,对于显示区的各个修改,注释掉kt的整个模块，也就是整个仪表盘
 ### 5.datawidget中发现了slot_resetonline,是一个很“遥远的函数”设置页面的clickbox发生改变时，会触发这个函数，但是却很整洁干净的完成了修改当前设置，以及setting.ini的所有功能
+### 5.1mainwindow.cpp 155-160:
+connect(myLtdsettingPage,SIGNAL(sig_toltdwidgetforresetallonline(QString)),MyLTDDataWidget,SLOT(slot_resetonline(QString)));
+connect(myLtdsettingPage,SIGNAL(sig_toltdwidgetforresetallonline(QString)),this,SLOT(slot_ResetMSGfactory(QString)));
+
+setting_page.cpp 175-180:
+connect(mySetting_Detail,SIGNAL(sig_toltdwidgetforresetallonline(QString)),this,SIGNAL(sig_toltdwidgetforresetallonline(QString)));
+setting_detail.cpp 1165-1170:
+void Setting_Detail::slot_ResetALLCBOX(){
+    sig_toltdwidgetforresetallonline(sender()->objectName());
+}
+
+引出了void Setting_Detail::slot_ResetALLCBOX()，但是到这里其实也不需要担心了，因为settingdetail和settingpage都是最新替换的，所以只有mainwindow.cpp 155-160需要添加
+这个和setting.cpp的移植同步做，先看看效果吧
+
+
+(mainwindow155-160)
+setting.cpp已经移植过了
+
+将slot_resetonline(QString)与信号cao链接后
+运行会出现myltddatawidget.h中
+    bool onlinewsd =true;
+    bool onlinesj =true;
+    bool onlineyg =true;
+    bool onlinetc =true;
+    bool onlinezndb =true;
+    bool onlineups =true;
+    bool onlinekt =true;
+    bool onlinedoor =true;
+    bool onlinebjsz =true;
+    bool onlinejksz =true;
+未定义，添加即可
