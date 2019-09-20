@@ -159,3 +159,4 @@ QSettings st("/yunhuan/setting.conf",QSettings::IniFormat);
 复制这个即可，里面包涵文字是白还是红，下面的drawtext写好if（！onlinewsd）即可
 
 ### 临时情况，当前ups，智能电表，空调是锁定状态，需要解锁，因为之前设计冷通道被锁定了
+### 临时情况，datawidget和yibiaowidget的报警对应关系错位，也是因为冷通道的原因
