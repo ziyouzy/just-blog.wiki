@@ -10,3 +10,7 @@
 ### 最常用命令为：
 ### 例如：scp -r test root@192.168.0.101:/var/www/ 把当前目录下的test目录上传到服务器的/var/www/ 目录
 
+### 4.让程序后台运行：
+### https://segmentfault.com/a/1190000017955583
+
+
