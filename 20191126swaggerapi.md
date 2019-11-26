@@ -8,3 +8,4 @@
 ### 必须运行./main才能访问网页，因为程序本身是web服务
 ### 使用beego的脚本生成执行文件并不能同时起到go build main.go的作用
 ### 但是依然指向的并不是www所在文件夹，是web服务启动时，将8080端口指向与绑定了web服务程序所在的根目录
+### **已经确认，回到第一条：main.go中的beego.BConfig.WebConfig.StaticDir["/abc"] = "swagger"前面的[“/abc”]为目录替换字符串，后面的"swagger"其实就是跑起来的web所指向的服务器文件目录，“swagger”代表了软件自身的相对路径，可以修改问服务器自身的www目录的绝对路径，实现功能的统一"/var/www/html"**
