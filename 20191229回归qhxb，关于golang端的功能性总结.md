@@ -9,3 +9,6 @@
 ### 今天准备修改首次不报判定功能
 
 ### 计划修改为，全天都录入，但是做好前端的过滤标签
+
+### MailorWXMsg内部会激活真正的预警redis广播（MailorWXMsg(isWX bool,num string,sig string,msgs string)）
+### 内部第394行，if(isWX){}决定了是否预警
