@@ -7,3 +7,5 @@
 ### IsDailyWaringtime(time_str)){//这个函数就是用来判定是否在保护期之后
 ### 上面这个函数存在于IsProtectingPeriod中，IsProtectingPeriod函数除了判定保护期间，也内置了首次不报判定
 ### 今天准备修改首次不报判定功能
+
+### 计划修改为，全天只有首次不会录入
