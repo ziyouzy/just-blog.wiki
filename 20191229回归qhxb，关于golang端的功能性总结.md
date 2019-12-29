@@ -12,3 +12,5 @@
 
 ### MailorWXMsg内部会激活真正的预警redis广播（MailorWXMsg(isWX bool,num string,sig string,msgs string)）
 ### 内部第394行，if(isWX){}决定了是否预警
+
+### 已经只保留了15分钟保护期的预警
