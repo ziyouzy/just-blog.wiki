@@ -10,6 +10,8 @@ su root
 ## sudo tasksel
 ## sudo apt-get install vsftpd(ftp可选)
 ## sudo apt-get install openssh-server（sftp可选）
+## 配置mysql（其实没啥可配置的）
+## 安装phpmydamin
 ## 首页软连接
 ## 安装FileZilla
 ## https://blog.csdn.net/stubbornness1219/article/details/50909760
